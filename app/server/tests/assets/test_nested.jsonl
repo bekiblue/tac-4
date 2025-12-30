@@ -1,0 +1,3 @@
+{"id": 1, "name": "Alice", "user": {"address": {"city": "NYC", "state": "NY", "zip": "10001"}}}
+{"id": 2, "name": "Bob", "user": {"profile": {"bio": "Developer", "avatar_url": "https://example.com/bob.jpg"}}}
+{"id": 3, "name": "Charlie", "user": {"preferences": {"theme": {"colors": {"primary": "#0066cc", "secondary": "#ff9900"}}}}}

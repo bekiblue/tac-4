@@ -48,4 +48,4 @@ trees/
 logs/
 
 # Agent output directories
-agents/
+agents/.claude/anthropic_key.sh

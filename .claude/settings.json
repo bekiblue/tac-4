@@ -76,5 +76,6 @@
         ]
       }
     ]
-  }
+  },
+  "apiKeyHelper": "/Users/Bek/Desktop/tac/tac-1/.claude/anthropic_key.sh"
 }
